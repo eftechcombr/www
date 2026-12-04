@@ -5,6 +5,8 @@ Welcome to the repository knowledge base. Start with the project overview, then 
 **Blog Posts Reference**
 
 The following blog posts have been added to the documentation index:
+- [AI Coding Agents Need Project Memory, Not Just a Bigger Context Window](../../content/en/blog/ai-memory-for-coding-agents.md) (en) — explains ai-memory's capture, consolidation, recall, and handoff workflow, with containerized GLPI deployment context and privacy caveats
+- [Agentes de programação precisam de memória de projeto, não apenas de mais contexto](../../content/pt-br/blog/ai-memory-para-agentes-de-programacao.md) (pt-br) — explica o fluxo de captura, consolidação, recuperação e transferência do ai-memory, com contexto de implantação containerizada do GLPI e cuidados de privacidade
 - [mcp-glpi v1.2.0: GLPI High-Level API v3.0 by Default, With v2.x Compatibility](../../content/en/blog/mcp-glpi-1-2-0.md) (en) — `eftechcombr/mcp-glpi` `v1.2.0` (npm `3.5.0`): GLPI High-Level API `v3.0` as default target for GLPI 12, configurable `GLPI_API_VERSION` and `api_version`, `normalizeApiVersion`, `apiVersion` status reporting, `ITEMTYPE_PATH_MAP` fixes (`Management/License`, `Project`), version-aware `scripts/smoke.ts` team checks, `/logout`-free `killSession()`, and multi-arch GHCR images (`1.2.0`, `1.2`, `3.5.0`, `latest`)
 - [mcp-glpi v1.2.0: High-Level API v3.0 do GLPI como padrão, com compatibilidade v2.x](../../content/pt-br/blog/mcp-glpi-1-2-0.md) (pt-br) — `eftechcombr/mcp-glpi` `v1.2.0` (npm `3.5.0`): High-Level API `v3.0` como alvo padrão no GLPI 12, `GLPI_API_VERSION` e `api_version` configuráveis, `normalizeApiVersion`, relatório de `apiVersion`, correções do `ITEMTYPE_PATH_MAP` (`Management/License`, `Project`), smoke tests cientes do formato de equipe por versão, `killSession()` sem `/logout` e imagens multi-arch no GHCR (`1.2.0`, `1.2`, `3.5.0`, `latest`)
 - [Apple container 1.7.1: Local Kubernetes Clusters in Lightweight macOS VMs](../../content/en/blog/apple-container-kubernetes-cluster.md) (en) — Apple `container` 1.7.1 `container cluster`: lightweight VM-backed local Kubernetes clusters on macOS, automatic kubeconfig wiring, heterogeneous worker pools, node lifecycle isolation, `--shared-image-store` security caveats, and custom Cilium CNI
@@ -74,6 +76,8 @@ The following blog posts have been added to the documentation index:
 | Tooling & Productivity Guide | `tooling.md` | CLI scripts, IDE configs, automation workflows |
 
 ## Recent Blog Posts
+- [AI Coding Agents Need Project Memory, Not Just a Bigger Context Window](../../content/en/blog/ai-memory-for-coding-agents.md) (en) — ai-memory's four-stage session continuity workflow, GLPI container deployment as a practical example, and privacy caveats
+- [Agentes de programação precisam de memória de projeto, não apenas de mais contexto](../../content/pt-br/blog/ai-memory-para-agentes-de-programacao.md) (pt-br) — fluxo de continuidade em quatro etapas do ai-memory, implantação containerizada do GLPI como exemplo e cuidados de privacidade
 - [Understanding P99 and Tail Latency](../../content/en/blog/p99-tail-latency/index.md) (en) — Why the mean lies and how to eliminate tail latency bottlenecks in production
 - [P99 e Latência de Cauda (Tail Latency)](../../content/pt-br/blog/p99-tail-latency/index.md) (pt-br) — Por que a média engana e como mitigar gargalos de latência de cauda em produção
 - [Understanding RFC 10008: The HTTP QUERY Method](../../content/en/blog/rfc-10008-http-query.md) (en) — Standardizing HTTP QUERY as a safe and idempotent method with a body payload
