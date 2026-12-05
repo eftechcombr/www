@@ -28,6 +28,8 @@ This directory contains ready-to-customize playbooks for AI agents collaborating
 - [Documentation Index](../docs/README.md)
 - [Agent Knowledge Base](../../AGENTS.md)
 - [Contributor Guidelines](../../CONTRIBUTING.md)
+- [Blog Post (Trivy GitHub Action)](../../content/en/blog/trivy-github-action/index.md)
+- [Post do Blog (Trivy GitHub Action)](../../content/pt-br/blog/trivy-github-action/index.md)
 - [Blog Post (AI Coding Agent Project Memory)](../../content/en/blog/ai-memory-for-coding-agents.md)
 - [Post do Blog (Memória de Projeto para Agentes de Programação)](../../content/pt-br/blog/ai-memory-para-agentes-de-programacao.md)
 - [Release Blog Post (GLPI 12.0.0)](../../content/en/blog/glpi-12-0-0/index.md)

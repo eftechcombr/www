@@ -5,6 +5,8 @@ Welcome to the repository knowledge base. Start with the project overview, then 
 **Blog Posts Reference**
 
 The following blog posts have been added to the documentation index:
+- [Add Trivy Security Scans to GitHub Actions](../../content/en/blog/trivy-github-action/index.md) (en) — official Trivy Action `v0.36.0`, image/filesystem/config scans, SARIF reporting, and the explicit nonzero `exit-code` needed to fail a workflow on findings
+- [Adicione verificações de segurança com Trivy ao GitHub Actions](../../content/pt-br/blog/trivy-github-action/index.md) (pt-br) — Trivy Action oficial `v0.36.0`, verificações de imagem/sistema de arquivos/configuração, relatório SARIF e o `exit-code` não zero explícito necessário para reprovar o workflow por achados
 - [AI Coding Agents Need Project Memory, Not Just a Bigger Context Window](../../content/en/blog/ai-memory-for-coding-agents.md) (en) — explains ai-memory's capture, consolidation, recall, and handoff workflow, with containerized GLPI deployment context and privacy caveats
 - [Agentes de programação precisam de memória de projeto, não apenas de mais contexto](../../content/pt-br/blog/ai-memory-para-agentes-de-programacao.md) (pt-br) — explica o fluxo de captura, consolidação, recuperação e transferência do ai-memory, com contexto de implantação containerizada do GLPI e cuidados de privacidade
 - [mcp-glpi v1.2.0: GLPI High-Level API v3.0 by Default, With v2.x Compatibility](../../content/en/blog/mcp-glpi-1-2-0.md) (en) — `eftechcombr/mcp-glpi` `v1.2.0` (npm `3.5.0`): GLPI High-Level API `v3.0` as default target for GLPI 12, configurable `GLPI_API_VERSION` and `api_version`, `normalizeApiVersion`, `apiVersion` status reporting, `ITEMTYPE_PATH_MAP` fixes (`Management/License`, `Project`), version-aware `scripts/smoke.ts` team checks, `/logout`-free `killSession()`, and multi-arch GHCR images (`1.2.0`, `1.2`, `3.5.0`, `latest`)
@@ -76,6 +78,8 @@ The following blog posts have been added to the documentation index:
 | Tooling & Productivity Guide | `tooling.md` | CLI scripts, IDE configs, automation workflows |
 
 ## Recent Blog Posts
+- [Add Trivy Security Scans to GitHub Actions](../../content/en/blog/trivy-github-action/index.md) (en) — image/filesystem/configuration scans, SARIF reporting, and explicit CI gate behavior for the official Trivy Action
+- [Adicione verificações de segurança com Trivy ao GitHub Actions](../../content/pt-br/blog/trivy-github-action/index.md) (pt-br) — verificações de imagem/sistema de arquivos/configuração, relatório SARIF e comportamento explícito do gate de CI com a Trivy Action oficial
 - [AI Coding Agents Need Project Memory, Not Just a Bigger Context Window](../../content/en/blog/ai-memory-for-coding-agents.md) (en) — ai-memory's four-stage session continuity workflow, GLPI container deployment as a practical example, and privacy caveats
 - [Agentes de programação precisam de memória de projeto, não apenas de mais contexto](../../content/pt-br/blog/ai-memory-para-agentes-de-programacao.md) (pt-br) — fluxo de continuidade em quatro etapas do ai-memory, implantação containerizada do GLPI como exemplo e cuidados de privacidade
 - [Understanding P99 and Tail Latency](../../content/en/blog/p99-tail-latency/index.md) (en) — Why the mean lies and how to eliminate tail latency bottlenecks in production
